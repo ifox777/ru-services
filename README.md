@@ -76,6 +76,9 @@
 
 ## Базы знаний, Wiki
 
+- [Linnex](https://linnex.io/) — Вики и база знаний для команды. Через MCP ИИ-агент может найти страницу вики и сверить её с решениями из памяти проекта. (_Есть бесплатный тариф._)\
+  \[🌤️-free option\] \[☁-Cloud]
+
 - [Yonote](https://yonote.ru/) — Альтернатива Notion - Trello - Asana - Coda - Confluence. (_Бесплатный тариф с ограничением функционала._)\
   \[🌤️-free option\] \[☁-Cloud] \[🏢-On Premise]
 
